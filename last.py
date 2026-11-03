@@ -112,7 +112,7 @@ Answer:
 """
 
                 try:
-                    llm = genai.GenerativeModel("gemini-2.5-flash-lite")
+                    llm = genai.GenerativeModel("gemini-3.5-flash-lite")
                     with st.spinner("HRBot is thinking..."):
                         response = llm.generate_content(prompt)
                         st.subheader("💬 Answer")
