@@ -100,7 +100,7 @@ Answer:
 
                 try:
 
-                    llm = genai.GenerativeModel("gemini-2.5-flash-lite")
+                    llm = genai.GenerativeModel("gemini-3.5-flash-lite")
 
                     with st.spinner("Gemini is thinking..."):
 
