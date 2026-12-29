@@ -1,1 +1,1 @@
-# rag_sistec_1
+# RAG project 
